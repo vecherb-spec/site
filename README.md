@@ -17,7 +17,7 @@ npm run build
 Рядом, не внутрь `dist/`, кладётся `api/lead.php`. Nginx должен отдавать статику из `dist/` и выполнять PHP по адресу `/api/lead.php`.
 
 ```nginx
-root /var/www/vecherproduction/dist;
+root /var/www/vecherprod/dist;
 index index.html;
 
 location / {
@@ -27,7 +27,7 @@ location / {
 location = /api/lead.php {
   include fastcgi_params;
   fastcgi_pass unix:/run/php/php-fpm.sock;
-  fastcgi_param SCRIPT_FILENAME /var/www/vecherproduction/api/lead.php;
+  fastcgi_param SCRIPT_FILENAME /var/www/vecherprod/api/lead.php;
 }
 ```
 
@@ -41,7 +41,7 @@ location = /api/lead.php {
 
 ## Перед публикацией
 
-- Домен уже указан как `https://vecherproduction.ru`. Если адрес другой — поменяйте `siteUrl` и пересоберите: обновятся canonical, Open Graph, `robots.txt` и `sitemap.xml`.
+- Домен указан как `https://vecherprod.ru`. Если адрес другой — поменяйте `siteUrl` и пересоберите: обновятся canonical, Open Graph, `robots.txt` и `sitemap.xml`.
 - В `index.html` и `privacy.html` блок Яндекс.Метрики закомментирован. Вставьте ID вместо `XXXXXX` и раскомментируйте.
 
 ## Изображения

@@ -8,7 +8,7 @@ export const site = {
   brand: "Vecher Production",
   brandRu: "Вечер Продакшн",
   descriptor: "трансляции · съёмка · студия",
-  siteUrl: "https://vecherproduction.ru",
+  siteUrl: "https://vecherprod.ru",
   description:
     "Вечер Продакшн (Vecher Production) — прямые трансляции мероприятий, многокамерные эфиры, вебинары и гибрид, съёмка и монтаж, студия для эфиров и подкастов.",
   leadEndpoint: "/api/lead.php",

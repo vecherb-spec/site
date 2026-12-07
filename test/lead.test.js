@@ -29,7 +29,7 @@ function valid(overrides = {}) {
 test("бренд и домен заданы в одном конфиге", () => {
   assert.equal(site.brand, "Vecher Production");
   assert.equal(site.brandRu, "Вечер Продакшн");
-  assert.equal(site.siteUrl, "https://vecherproduction.ru");
+  assert.equal(site.siteUrl, "https://vecherprod.ru");
   assert.equal(site.descriptor, "трансляции · съёмка · студия");
 });
 
