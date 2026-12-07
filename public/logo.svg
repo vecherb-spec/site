@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 128" role="img" aria-label="Vecher Production">
+  <rect width="640" height="128" fill="#0b0a09"/>
+  <path d="M36 72h56" fill="none" stroke="#f4f0e6" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="78" cy="72" r="7" fill="#ff2e2e"/>
+  <text x="112" y="62" fill="#f4f0e6" font-family="Unbounded, Inter, Arial, sans-serif" font-size="32" font-weight="700">Vecher Production</text>
+  <text x="112" y="92" fill="#b7b1a6" font-family="Manrope, Inter, Arial, sans-serif" font-size="16">трансляции · съёмка · студия</text>
+</svg>
